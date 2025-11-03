@@ -4,8 +4,6 @@ import org.springframework.data.jpa.repository.JpaRepository;
 
 import net.javaguides.ems.entity.Employee;
 
-public interface EmployeesRepository extends JpaRepository<Employee,Long> {
-
-
+public interface EmployeesRepository extends JpaRepository<Employee, Long> {
 
 }
